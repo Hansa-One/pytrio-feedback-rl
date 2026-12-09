@@ -1,0 +1,26 @@
+{
+  "seeds": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "rewards": [
+    -0.03677722414254736,
+    -0.06723547817381814,
+    -0.0125322882261798,
+    -0.03677722414254736
+  ],
+  "advantages": [
+    0.0015533295287258053,
+    -0.028904924502544976,
+    0.025798265445093366,
+    0.0015533295287258053
+  ],
+  "skip_reason": null,
+  "usage": {
+    "train/input_tokens": 6154,
+    "train/output_tokens": 274
+  },
+  "uncertainty": "One task, four correlated trajectories, at most one optimizer update; not evidence of generalization or improved investment performance. Token-summed importance_sampling, centered rewards, no PPO clipping, no KL/reference model, no reward-std normalization or length normalization."
+}

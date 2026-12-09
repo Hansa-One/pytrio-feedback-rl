@@ -1,0 +1,81 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "sdk": "0.2.9",
+  "lora": {
+    "rank": 16,
+    "train_mlp": true,
+    "train_attn": true,
+    "train_unembed": false
+  },
+  "optimizer": {
+    "learning_rate": 1e-05,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "eps": 1e-08,
+    "weight_decay": 0.0,
+    "grad_clip_norm": 1.0
+  },
+  "optimizer_state": "fresh; load_state restores weights only",
+  "loss": "importance_sampling",
+  "loss_fn_config": null,
+  "auto_shift": false,
+  "group_size": 4,
+  "seeds": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "max_optimizer_steps": 1,
+  "advantage": "reward - group mean",
+  "sources": {
+    "train.py": "189630b03b1949957416587d0a5f45d75da3fbdfa2c5b7bbc65c1063f39e5fcf",
+    "evaluate.py": "8d47d975a1a0e151341922ff65eefe2330fff6bdf7fc2ed0d4409615676994c5",
+    "rollout.py": "2dc79dd0e7b7981311024d914c2303405f0138f83671aa4e6ad6755042432f25",
+    "task.py": "cdb473031627ea42368b8c1a07d51708ce8b55c9bc3063ff484278d1d09d51f3",
+    "core/data.py": "968cfc4f79e5e20cae1b3a5d72783671a396db578125501bc24bdee8f0e8d193",
+    "core/factors.py": "9ae1ab12eb1d029c819fb43f78e44266f024d7c0532496235d55508d6271f475",
+    "core/scoring.py": "1dd5f460031a83ab9a7280c7831f3406efe70abeb906d70e30b63c8fe61db830",
+    "core/environment.py": "8a7faafda2ba752885258a84850e21cdfeaaf91fd7e90071c1fa1f9c2336c176"
+  },
+  "tokenizer": {
+    "chat_template.jinja": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+    "config.json": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+    "tokenizer.json": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+    "tokenizer_config.json": "207c03c41a06a9c3b0cc527d8a56115159c1eac6b59a4ffae85b646e773d074e"
+  },
+  "tasks": {
+    "train": {
+      "year": 2022,
+      "market_sha256": "94312071daf937e2d5639186dd88417faf4207d9795a848cf8f4e09ec9127e51",
+      "manifest_sha256": "ce111e56d5afb86855409769dc789a046a036b1ecd6392c3506ff54e639dbd63"
+    },
+    "eval": {
+      "year": 2023,
+      "market_sha256": "b786c66efb4b1a9abe00a0721db7d3e4b0f65a8228e45ebd61388b2830fbecc2",
+      "manifest_sha256": "2401fda8be5ca198bd89284d83953ea87b7031dc054fc778e2a518825d34550f"
+    }
+  },
+  "sampling": {
+    "temperature": 0.4,
+    "max_tokens": 384,
+    "top_p": 1.0,
+    "top_k": -1,
+    "stop": [
+      248046
+    ]
+  },
+  "seed_derivation": "episode_seed + zero_based_turn",
+  "prompt_sha256": "1924e69e1d1470d1ad5878bc61345431b314a297ce92d3e4b1829b897b8aab3e",
+  "versions": {
+    "pytrio": "0.2.9",
+    "numpy": "2.5.5",
+    "transformers": "5.25.1",
+    "swanlab": "0.10.6"
+  },
+  "uncertainty": "One task, four correlated trajectories, at most one optimizer update; not evidence of generalization or improved investment performance. Token-summed importance_sampling, centered rewards, no PPO clipping, no KL/reference model, no reward-std normalization or length normalization.",
+  "initialization": "part1_full_state_weights_fresh_optimizer",
+  "state_config_sha256": "62812a7b6c8b6dd8b285dc93fcdb1d04e51aca3c3ada91459906ed4e0ca5d5a2",
+  "state_uri_sha256": "3fbaf61292f421e83e847cacffe09767ec3f98eb75d799da3522fde6b61c7c23",
+  "config_sha256": "443fae70e2df4f6f59028a8702f681f3bd6d368d2fde2d4b7638c07a3ae3b73a"
+}

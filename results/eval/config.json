@@ -1,0 +1,46 @@
+{
+  "mode": "paired_saved_initial_vs_trained",
+  "model": "Qwen/Qwen3.8-27B",
+  "seeds": [
+    101,
+    102,
+    103,
+    104
+  ],
+  "split": "eval",
+  "task": {
+    "year": 2023,
+    "market_sha256": "b786c66efb4b1a9abe00a0721db7d3e4b0f65a8228e45ebd61388b2830fbecc2",
+    "manifest_sha256": "2401fda8be5ca198bd89284d83953ea87b7031dc054fc778e2a518825d34550f"
+  },
+  "tokenizer": {
+    "chat_template.jinja": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+    "config.json": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+    "tokenizer.json": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+    "tokenizer_config.json": "207c03c41a06a9c3b0cc527d8a56115159c1eac6b59a4ffae85b646e773d074e"
+  },
+  "sources": {
+    "train.py": "a4293b9955f683214a0e76f3d94101df8a2e08150c787c6edb7b38201e0d53ac",
+    "evaluate.py": "8d47d975a1a0e151341922ff65eefe2330fff6bdf7fc2ed0d4409615676994c5",
+    "rollout.py": "2dc79dd0e7b7981311024d914c2303405f0138f83671aa4e6ad6755042432f25",
+    "task.py": "cdb473031627ea42368b8c1a07d51708ce8b55c9bc3063ff484278d1d09d51f3",
+    "core/data.py": "968cfc4f79e5e20cae1b3a5d72783671a396db578125501bc24bdee8f0e8d193",
+    "core/factors.py": "9ae1ab12eb1d029c819fb43f78e44266f024d7c0532496235d55508d6271f475",
+    "core/scoring.py": "1dd5f460031a83ab9a7280c7831f3406efe70abeb906d70e30b63c8fe61db830",
+    "core/environment.py": "8a7faafda2ba752885258a84850e21cdfeaaf91fd7e90071c1fa1f9c2336c176"
+  },
+  "sampling": {
+    "temperature": 0.4,
+    "max_tokens": 384,
+    "top_p": 1.0,
+    "top_k": -1,
+    "stop": [
+      248046
+    ]
+  },
+  "prompt_sha256": "1924e69e1d1470d1ad5878bc61345431b314a297ce92d3e4b1829b897b8aab3e",
+  "seed_derivation": "episode_seed + zero_based_turn",
+  "training_config_sha256": "92d5d254fde30ce1a000e1e2146e0afae83353135162f1b80e64fb1b8d5f9dc4",
+  "uncertainty": "Public eval is held out from this optimizer step, not an untouched blind test. A handful of paired seeds on one task has large uncertainty; paired reward differences are descriptive only, not a confidence interval or financial alpha claim. Separate sampler requests may be nondeterministic even with matched seeds.",
+  "config_sha256": "5216168d4a9e33460592f42acd041d93a32bde8aab8a8679634ed5944840b0bd"
+}

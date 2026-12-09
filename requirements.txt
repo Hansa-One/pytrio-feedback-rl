@@ -1,0 +1,7 @@
+numpy==2.5.5
+pandas==2.3.3
+pyarrow==26.0.1
+pytrio==0.2.9
+transformers==5.25.1
+swanlab==0.10.6
+pytest>=8,<10

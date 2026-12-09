@@ -1,0 +1,27 @@
+{
+  "config_sha256": "92d5d254fde30ce1a000e1e2146e0afae83353135162f1b80e64fb1b8d5f9dc4",
+  "confirmed_optimizer_updates": 1,
+  "optimizer_requested": true,
+  "optimizer_result_uncertain": false,
+  "initial_sampler": "private-checkpoint-uri-not-distributed",
+  "final_sampler": "private-checkpoint-uri-not-distributed",
+  "final_state": "private-checkpoint-uri-not-distributed",
+  "status": "completed",
+  "source_state": "private-checkpoint-uri-not-distributed",
+  "metrics": {
+    "train/reward_mean": -0.038330553671273165,
+    "train/reward_std": 0.019402775740360877,
+    "train/valid_submissions": 4,
+    "train/input_tokens": 6154,
+    "train/output_tokens": 274,
+    "train/group_size": 4,
+    "train/degenerate_group": 0,
+    "train/effective_optimizer_updates": 1,
+    "forward/loss_sum": 1.1354961693286896,
+    "forward/loss_mean": 0.0004651766363493198,
+    "forward/token_count": 2441.0,
+    "optimizer/grad_norm": 0.0028796333278871653,
+    "optimizer/learning_rate": 1e-05
+  },
+  "uncertainty": "One task, four correlated trajectories, at most one optimizer update; not evidence of generalization or improved investment performance. Token-summed importance_sampling, centered rewards, no PPO clipping, no KL/reference model, no reward-std normalization or length normalization."
+}

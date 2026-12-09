@@ -1,0 +1,120 @@
+{
+  "train": {
+    "train": [
+      {
+        "seed": 17,
+        "attempts": 3,
+        "valid_evaluations": 3,
+        "id": "E3",
+        "formula": "rank(-delay(close,10)/close-1)",
+        "net_active": -0.03677722414254736,
+        "reward": -0.03677722414254736
+      },
+      {
+        "seed": 18,
+        "attempts": 3,
+        "valid_evaluations": 2,
+        "id": "E3",
+        "formula": "rank(-delay(close,10)/close-1)*volume/ts_mean(volume,20)-1",
+        "net_active": -0.06723547817381814,
+        "reward": -0.06723547817381814
+      },
+      {
+        "seed": 19,
+        "attempts": 2,
+        "valid_evaluations": 2,
+        "id": "E1",
+        "formula": "rank(volume/delay(volume,1)-1)",
+        "net_active": -0.0125322882261798,
+        "reward": -0.0125322882261798
+      },
+      {
+        "seed": 20,
+        "attempts": 2,
+        "valid_evaluations": 2,
+        "id": "E2",
+        "formula": "rank(-delay(close,10)/close-1)",
+        "net_active": -0.03677722414254736,
+        "reward": -0.03677722414254736
+      }
+    ]
+  },
+  "eval": {
+    "initial": [
+      {
+        "seed": 101,
+        "attempts": 2,
+        "valid_evaluations": 2,
+        "id": "E1",
+        "formula": "rank(delay(close,1)/close-1)",
+        "net_active": -0.00861806813454602,
+        "reward": -0.00861806813454602
+      },
+      {
+        "seed": 102,
+        "attempts": 2,
+        "valid_evaluations": 2,
+        "id": "E2",
+        "formula": "rank(-delay(close/open-1,1)*volume/ts_mean(volume,20))",
+        "net_active": -0.025071071641137532,
+        "reward": -0.025071071641137532
+      },
+      {
+        "seed": 103,
+        "attempts": 2,
+        "valid_evaluations": 2,
+        "id": "E1",
+        "formula": "rank(-delay(close,1)/close-1)",
+        "net_active": -0.060075335349601966,
+        "reward": -0.060075335349601966
+      },
+      {
+        "seed": 104,
+        "attempts": 3,
+        "valid_evaluations": 3,
+        "id": "E1",
+        "formula": "rank(-delay(close,1)/close-1)*rank(volume/delay(volume,1)-1)",
+        "net_active": -0.10676279866373306,
+        "reward": -0.10676279866373306
+      }
+    ],
+    "trained": [
+      {
+        "seed": 101,
+        "attempts": 2,
+        "valid_evaluations": 2,
+        "id": "E2",
+        "formula": "rank(delay(close,1)/close-1)*rank(volume/delay(volume,1)-1)",
+        "net_active": 0.04097231137400181,
+        "reward": 0.04097231137400181
+      },
+      {
+        "seed": 102,
+        "attempts": 2,
+        "valid_evaluations": 2,
+        "id": "E2",
+        "formula": "rank(delay(close,1)/close-1)*rank(volume/delay(volume,1)-1)",
+        "net_active": 0.04097231137400181,
+        "reward": 0.04097231137400181
+      },
+      {
+        "seed": 103,
+        "attempts": 2,
+        "valid_evaluations": 2,
+        "id": "E2",
+        "formula": "rank(ts_mean(volume/delay(volume,1)-1,5)-1)",
+        "net_active": -0.061477695473144967,
+        "reward": -0.061477695473144967
+      },
+      {
+        "seed": 104,
+        "attempts": 2,
+        "valid_evaluations": 2,
+        "id": "E1",
+        "formula": "rank(volume/delay(volume,1)-1)",
+        "net_active": -0.07647193406764885,
+        "reward": -0.07647193406764885
+      }
+    ]
+  }
+}

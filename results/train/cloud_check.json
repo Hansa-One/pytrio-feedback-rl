@@ -1,0 +1,20 @@
+{
+  "state": "FINISHED",
+  "step": 1,
+  "metric_verified": true,
+  "verified_keys": [
+    "forward/loss_mean",
+    "forward/loss_sum",
+    "forward/token_count",
+    "optimizer/grad_norm",
+    "optimizer/learning_rate",
+    "train/degenerate_group",
+    "train/effective_optimizer_updates",
+    "train/group_size",
+    "train/input_tokens",
+    "train/output_tokens",
+    "train/reward_mean",
+    "train/reward_std",
+    "train/valid_submissions"
+  ]
+}

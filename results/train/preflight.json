@@ -1,0 +1,31 @@
+{
+  "mode": "offline_preflight",
+  "remote_operations": 0,
+  "optimizer_updates": 0,
+  "loss": "importance_sampling",
+  "sdk": "0.2.9",
+  "archived_turns": 4,
+  "mask": {
+    "input_tokens": 3260,
+    "assistant_tokens": 102,
+    "masked_tokens": 3158
+  },
+  "diagnostic_rewards": [
+    -1.0,
+    -0.2,
+    0.1,
+    0.5
+  ],
+  "diagnostic_advantages": [
+    -0.85,
+    -0.05000000000000002,
+    0.25,
+    0.65
+  ],
+  "degenerate_group": "skipped",
+  "archive_sha256": {
+    "config.json": "3d848ac65276e74b8d24b83c60a32b3c3b6c1768eaa48424428136461bf5133f",
+    "turns.jsonl": "4b0f7c40b105dadf89d6a594e533026a2bd9f033f6a78c1e71ff6c79825b6896",
+    "report.json": "d9d508ee8197e9d7ab8418bea1fe6ecf19d92c03d30499d3171fd8c85f32c725"
+  }
+}

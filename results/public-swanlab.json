@@ -1,0 +1,38 @@
+{
+  "3f3mlu44": {
+    "public_url": "https://swanlab.cn/@pescn/pytrio-feedback-rl/runs/uy73dnlo",
+    "steps": {
+      "1": {
+        "train/reward_mean": -0.038330553671273165,
+        "train/reward_std": 0.019402775740360877,
+        "train/valid_submissions": 4,
+        "train/input_tokens": 6154,
+        "train/output_tokens": 274,
+        "train/group_size": 4,
+        "train/degenerate_group": 0,
+        "train/effective_optimizer_updates": 1,
+        "forward/loss_sum": 1.1354961693286896,
+        "forward/loss_mean": 0.0004651766363493198,
+        "forward/token_count": 2441,
+        "optimizer/grad_norm": 0.0028796333278871653,
+        "optimizer/learning_rate": 1e-05
+      }
+    }
+  },
+  "f6jzjduk": {
+    "public_url": "https://swanlab.cn/@pescn/pytrio-feedback-rl/runs/7c3wpw2m",
+    "steps": {
+      "0": {
+        "eval/initial_reward_mean": -0.050131818447254645,
+        "eval/initial_valid_submissions": 4,
+        "eval/initial_input_tokens": 5616,
+        "eval/initial_output_tokens": 270,
+        "eval/trained_reward_mean": -0.014001251698197548,
+        "eval/trained_valid_submissions": 4,
+        "eval/trained_input_tokens": 4847,
+        "eval/trained_output_tokens": 230,
+        "eval/paired_mean_difference": 0.0361305667490571
+      }
+    }
+  }
+}

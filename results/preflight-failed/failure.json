@@ -1,0 +1,6 @@
+{
+  "type": "ControlAPIError",
+  "confirmed_optimizer_updates": 0,
+  "optimizer_result_uncertain": false,
+  "instruction": "Do not automatically retry: inspect remote state first."
+}

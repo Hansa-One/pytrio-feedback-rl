@@ -1,0 +1,15 @@
+{
+  "url": "https://swanlab.cn/@pescn/pocket_pivot/runs/f6jzjduk",
+  "state": "FINISHED",
+  "metrics": {
+    "eval/initial_reward_mean": -0.050131818447254645,
+    "eval/initial_valid_submissions": 4,
+    "eval/initial_input_tokens": 5616,
+    "eval/initial_output_tokens": 270,
+    "eval/trained_reward_mean": -0.014001251698197548,
+    "eval/trained_valid_submissions": 4,
+    "eval/trained_input_tokens": 4847,
+    "eval/trained_output_tokens": 230,
+    "eval/paired_mean_difference": 0.0361305667490571
+  }
+}

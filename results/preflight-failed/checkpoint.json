@@ -1,0 +1,11 @@
+{
+  "config_sha256": "443fae70e2df4f6f59028a8702f681f3bd6d368d2fde2d4b7638c07a3ae3b73a",
+  "confirmed_optimizer_updates": 0,
+  "optimizer_requested": false,
+  "optimizer_result_uncertain": false,
+  "initial_sampler": null,
+  "final_sampler": null,
+  "final_state": null,
+  "status": "failed",
+  "source_state": "private-checkpoint-uri-not-distributed"
+}

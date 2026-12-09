@@ -1,0 +1,59 @@
+{
+  "tasks": {
+    "2022": {
+      "feedback": [
+        "2022-02-01",
+        "2022-02-28"
+      ],
+      "judge": [
+        "2022-03-01",
+        "2022-04-30"
+      ],
+      "manifest_sha256": "d8fac229d2d4833f475ce4f728dcfad690b77ce536c081b33b1ba5bf83913902"
+    },
+    "2023": {
+      "feedback": [
+        "2023-06-01",
+        "2023-06-30"
+      ],
+      "judge": [
+        "2023-07-01",
+        "2023-08-31"
+      ],
+      "manifest_sha256": "1e6f28790531dbc2e240a5e2ae017907933e61d5fc305cce353df2ea9eb29f9d"
+    },
+    "2024": {
+      "feedback": [
+        "2024-11-01",
+        "2024-11-30"
+      ],
+      "judge": [
+        "2024-12-01",
+        "2025-01-31"
+      ],
+      "manifest_sha256": "842366e82151797a95336cfe8664469203bb3cefcae250f3c839809ca01d0018"
+    }
+  },
+  "arms": {
+    "initial": "private-checkpoint-uri-not-distributed",
+    "trained": "private-checkpoint-uri-not-distributed"
+  },
+  "seeds": [
+    101,
+    102,
+    103,
+    104
+  ],
+  "model": "Qwen/Qwen3.8-27B",
+  "sampling": {
+    "temperature": 0.4,
+    "max_tokens": 384,
+    "top_p": 1.0,
+    "top_k": -1,
+    "stop": [
+      248046
+    ]
+  },
+  "training_steps": 0,
+  "protocol": "same 3 evaluations + submit as one-step paired evaluation; no resampling"
+}

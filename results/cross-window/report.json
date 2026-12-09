@@ -1,0 +1,152 @@
+{
+  "2022": {
+    "initial": {
+      "values": [
+        -0.15955070387250048,
+        -0.03824240812955604,
+        -0.15955070387250048,
+        -0.13281972328641534
+      ],
+      "mean_active": -0.12254088479024308,
+      "rewards": [
+        -0.15955070387250048,
+        -0.03824240812955604,
+        -0.15955070387250048,
+        -0.13281972328641534
+      ],
+      "mean_reward": -0.12254088479024308,
+      "valid": 4,
+      "formulas": [
+        "rank(delay(close,10)/close-1)*-1",
+        "rank(-delay(close,5)/close-1)",
+        "rank(-delay(close,10)/close-1)",
+        "rank(-delay(close,1)/close-1)*rank(volume/delay(volume,1)-1)"
+      ]
+    },
+    "trained": {
+      "values": [
+        0.10242673098155808,
+        0.025535431183078217,
+        -0.03868318420942796,
+        0.025535431183078217
+      ],
+      "mean_active": 0.02870360228457164,
+      "rewards": [
+        0.10242673098155808,
+        0.025535431183078217,
+        -0.03868318420942796,
+        0.025535431183078217
+      ],
+      "mean_reward": 0.02870360228457164,
+      "valid": 4,
+      "formulas": [
+        "rank(delay(close,1)/close-1)",
+        "rank(delay(close,1)/close-1)*rank(volume/delay(volume,1)-1)",
+        "rank(delay(volume/delay(volume,1)-1,1))",
+        "rank(delay(close,1)/close-1)*rank(volume/delay(volume,1)-1)"
+      ]
+    },
+    "paired_active_delta": 0.15124448707481472,
+    "paired_valid": 4
+  },
+  "2023": {
+    "initial": {
+      "values": [
+        -0.01475154592507133,
+        -0.027369749848043634,
+        0.007520464783286274,
+        0.007443351077929927
+      ],
+      "mean_active": -0.006789369977974691,
+      "rewards": [
+        -0.01475154592507133,
+        -0.027369749848043634,
+        0.007520464783286274,
+        0.007443351077929927
+      ],
+      "mean_reward": -0.006789369977974691,
+      "valid": 4,
+      "formulas": [
+        "rank(-delay(close/open-1,1))",
+        "rank(delay(close,20)/close-1)",
+        "rank(-ts_mean(delay(close,1)/close-1,20))",
+        "rank(-delay(close,5)/close-1)*rank(amount/delay(amount,5)-1)"
+      ]
+    },
+    "trained": {
+      "values": [
+        -0.0664411765546058,
+        -0.12082186309488085,
+        -0.06929068661917992,
+        -0.06929068661917992
+      ],
+      "mean_active": -0.08146110322196162,
+      "rewards": [
+        -0.0664411765546058,
+        -0.12082186309488085,
+        -0.06929068661917992,
+        -0.06929068661917992
+      ],
+      "mean_reward": -0.08146110322196162,
+      "valid": 4,
+      "formulas": [
+        "rank(ts_mean(volume/delay(volume,1)-1,5)-ts_mean(volume/delay(volume,1)-1,20))",
+        "rank(volume/delay(volume,1)-1)",
+        "rank(ts_mean(volume/delay(volume,1)-1,5)-1)",
+        "rank(ts_mean(volume/delay(volume,1)-1,5)-1)"
+      ]
+    },
+    "paired_active_delta": -0.07467173324398693,
+    "paired_valid": 4
+  },
+  "2024": {
+    "initial": {
+      "values": [
+        -0.11777053542704385,
+        -0.14971006925648367,
+        -0.1934493366817157,
+        -0.12059215299038184
+      ],
+      "mean_active": -0.14538052358890627,
+      "rewards": [
+        -0.11777053542704385,
+        -0.14971006925648367,
+        -0.1934493366817157,
+        -0.12059215299038184
+      ],
+      "mean_reward": -0.14538052358890627,
+      "valid": 4,
+      "formulas": [
+        "rank(delay(close,10)/close-1)*-1",
+        "rank(-delay(close,20)/close-1)*rank(volume/ts_mean(volume,20)-1)",
+        "rank(-delay(close,1)/close-1)",
+        "rank(-delay(close,5)/close-1)*rank(ts_mean(volume/delay(volume,1)-1,5))"
+      ]
+    },
+    "trained": {
+      "values": [
+        0.10913293883198916,
+        0.10913293883198916,
+        -0.0826947390467242,
+        0.10913293883198916
+      ],
+      "mean_active": 0.06117601936231082,
+      "rewards": [
+        0.10913293883198916,
+        0.10913293883198916,
+        -0.0826947390467242,
+        0.10913293883198916
+      ],
+      "mean_reward": 0.06117601936231082,
+      "valid": 4,
+      "formulas": [
+        "rank(delay(close,1)/close-1)*rank(volume/delay(volume,1)-1)",
+        "rank(delay(close,1)/close-1)*rank(volume/delay(volume,1)-1)",
+        "rank(ts_mean(volume/delay(volume,1)-1,5)-1)",
+        "rank(delay(close,1)/close-1)*rank(volume/delay(volume,1)-1)"
+      ]
+    },
+    "paired_active_delta": 0.2065565429512171,
+    "paired_valid": 4
+  }
+}

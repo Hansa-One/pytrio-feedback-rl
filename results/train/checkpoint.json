@@ -1,0 +1,11 @@
+{
+  "config_sha256": "92d5d254fde30ce1a000e1e2146e0afae83353135162f1b80e64fb1b8d5f9dc4",
+  "confirmed_optimizer_updates": 1,
+  "optimizer_requested": true,
+  "optimizer_result_uncertain": false,
+  "initial_sampler": "private-checkpoint-uri-not-distributed",
+  "final_sampler": "private-checkpoint-uri-not-distributed",
+  "final_state": "private-checkpoint-uri-not-distributed",
+  "status": "completed",
+  "source_state": "private-checkpoint-uri-not-distributed"
+}
