@@ -114,7 +114,7 @@ python evaluate.py --run work/my-train --seeds 101 --execute --output work/my-pa
 
 平均配对差为 **+3.61 个百分点**，四个种子中三个改善、一个下降。八条轨迹的奖励均未触发裁剪，因此配对奖励差等于净主动收益差。更新后的两个正净主动收益样本（种子 101、102）提交了同一公式：`rank(delay(close,1)/close-1)*rank(volume/delay(volume,1)-1)`。各轨迹均评估至少两次，展示了提案、观察反馈和提交的过程。配对差描述的是一次更新在单个公开持出窗口的结果；四个种子共享同一段行情，不能据此推断泛化、稳定盈利或更新使模型更善于利用反馈。
 
-**归档与核验。** [本地训练汇总](results/train/report.json)、[配对报告](results/eval/report.json)与[逐题最终公式](results/replay.json)可直接查阅；[SwanLab 训练记录](https://swanlab.cn/@pescn/pocket_pivot/runs/3f3mlu44)和归档权重按各自权限访问。首次调用旧恢复 API 在训练前被拒，更新次数为零。正式运行完成后，独立 API 核验确认云端状态为 `FINISHED`，训练指标和确认步数一致；核验未触发新更新。归档保留原运行源码指纹，当前脚本已补齐事后读回所需的导入。
+**归档与核验。** [本地训练汇总](results/train/report.json)、[配对报告](results/eval/report.json)与[逐题最终公式](results/replay.json)可直接查阅；[SwanLab 公开训练指标](https://swanlab.cn/@pescn/pytrio-feedback-rl/runs/uy73dnlo)与[公开配对指标](https://swanlab.cn/@pescn/pytrio-feedback-rl/runs/7c3wpw2m)无需原私有项目权限。首次调用旧恢复 API 在训练前被拒，更新次数为零。正式运行完成后，独立 API 核验确认云端状态为 `FINISHED`，训练指标和确认步数一致；核验未触发新更新。归档保留原运行源码指纹，当前脚本已补齐事后读回所需的导入。
 
 ## 扩展阅读 A｜三窗复评：两窗改善，一窗回落
 
