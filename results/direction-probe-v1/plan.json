@@ -1,0 +1,24 @@
+{
+  "task": "2023 autumn public development",
+  "anchor": "rank(delay(close,1)/close-1)",
+  "model": "Qwen/Qwen3.8-27B",
+  "seed": 101,
+  "conditions": {
+    "free": "Use the feedback to decide whether to refine the current hypothesis or test a different one. Choose for yourself.",
+    "switch_requested": "Test a different economic hypothesis; do not just change a window or coefficient. You choose the new hypothesis."
+  },
+  "system": "You are an A-share factor researcher. You inherit E1, its expression and actual visible-window feedback. Make exactly one new proposal, then use the feedback to submit either E1 or the new eligible ID. Return only the requested JSON object, no prose, markdown or invented feedback. Proposal keys: action=evaluate and expression. Submission keys: action=submit and id. Allowed fields: open,close,volume,amount. Functions: delay(x,n),ts_mean(x,n),ts_std_dev(x,n),rank(x). Rank is a same-day percentile. Windows are positive integer literals. + - * / allowed. Portfolio: highest 5 of 30 liquid stocks; feedback is net return minus equal-weight pool benchmark.",
+  "sampling": {
+    "temperature": 0.4,
+    "max_tokens": 384,
+    "top_p": 1.0,
+    "top_k": -1
+  },
+  "threshold": "changed AST ignoring numeric literals AND mean visible Top5 replacement >= 0.4; interpret economic mechanism separately",
+  "resampling": false,
+  "training_steps": 0,
+  "sampler_fingerprints": {
+    "initial": "458959f20fa94223a2adaa80b6904febe87334cfd55f44fa4c04d8766f21d451",
+    "trained": "9289dcdda6cfc20fe764ad31bbeb87202bd4c63e4f7f42ef6acc02d9daebe9ba"
+  }
+}

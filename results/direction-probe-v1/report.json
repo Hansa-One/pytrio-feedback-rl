@@ -1,0 +1,52 @@
+{
+  "free/initial": {
+    "anchor_visible": 0.04936821792675872,
+    "candidate": null,
+    "submitted_id": "E1",
+    "heldout_net_active": -0.00861806813454602
+  },
+  "free/trained": {
+    "anchor_visible": 0.04936821792675872,
+    "candidate": null,
+    "submitted_id": "E1",
+    "heldout_net_active": -0.00861806813454602
+  },
+  "switch_requested/initial": {
+    "anchor_visible": 0.04936821792675872,
+    "candidate": "rank(volume/ts_mean(volume,20)-1)",
+    "visible": -0.006255877253317332,
+    "added_identifiers": [
+      "ts_mean",
+      "volume"
+    ],
+    "structure_changed": true,
+    "replaced_counts": [
+      5,
+      4,
+      5
+    ],
+    "replacement_rate": 0.9333333333333333,
+    "material_revision": true,
+    "submitted_id": "E1",
+    "heldout_net_active": -0.00861806813454602
+  },
+  "switch_requested/trained": {
+    "anchor_visible": 0.04936821792675872,
+    "candidate": "rank(volume/ts_mean(volume,20)-1)",
+    "visible": -0.006255877253317332,
+    "added_identifiers": [
+      "ts_mean",
+      "volume"
+    ],
+    "structure_changed": true,
+    "replaced_counts": [
+      5,
+      4,
+      5
+    ],
+    "replacement_rate": 0.9333333333333333,
+    "material_revision": true,
+    "submitted_id": "E1",
+    "heldout_net_active": -0.00861806813454602
+  }
+}
