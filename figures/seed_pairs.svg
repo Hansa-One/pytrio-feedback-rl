@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="chart-title chart-desc" xml:lang="zh-CN">
+<title id="chart-title">一步更新后，四个种子有三个改善</title>
+<desc id="chart-desc">2023 年 10–11 月持出净超额（百分点）。每行是同一个种子下的两次独立研究。</desc>
+<metadata>[{&quot;path&quot;: &quot;../feedback_rl/results/eval/trajectories.jsonl&quot;, &quot;sha256&quot;: &quot;8fbe3292086e591873e9451a9e3011988dc8fcaa3e9e296aa27947880ad4a2b0&quot;}]</metadata>
+<style>text{font-family:sans-serif;font-variant-numeric:tabular-nums}.tick{fill:#60717b;font-size:17px}.note{fill:#60717b;font-size:17px}</style>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" fill="#fffefa"><title></title></rect>
+<line x1="64.00" y1="40.00" x2="108.00" y2="40.00" stroke="#137e87" stroke-width="4" stroke-dasharray=""/>
+<text x="64.00" y="88.00" font-size="34" font-weight="700" fill="#22333d" text-anchor="start" class="">一步更新后，四个种子有三个改善</text>
+<text x="1136.00" y="49.00" font-size="20" font-weight="700" fill="#137e87" text-anchor="end" class="">02   /   RL</text>
+<text x="64.00" y="132.00" font-size="23" font-weight="400" fill="#60717b" text-anchor="start" class="">2023 年 10–11 月持出净超额（百分点）。每行是同一个种子下的两次独立研究。</text>
+<rect x="66.00" y="174.00" width="18.00" height="18.00" fill="#59718d"><title></title></rect>
+<text x="98.00" y="191.00" font-size="22" font-weight="400" fill="#59718d" text-anchor="start" class="">更新前 · SFT</text>
+<circle cx="323.00" cy="183.00" r="10" fill="#137e87"/>
+<text x="346.00" y="191.00" font-size="22" font-weight="400" fill="#137e87" text-anchor="start" class="">更新后 · 一步 RL</text>
+<text x="1134.00" y="191.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="end" class="">配对差 / pp</text>
+<line x1="266.00" y1="233.00" x2="266.00" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="266.00" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">-12</text>
+<line x1="384.67" y1="233.00" x2="384.67" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="384.67" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">-9</text>
+<line x1="503.33" y1="233.00" x2="503.33" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="503.33" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">-6</text>
+<line x1="622.00" y1="233.00" x2="622.00" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="622.00" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">-3</text>
+<line x1="740.67" y1="233.00" x2="740.67" y2="596.00" stroke="#60717b" stroke-width="2" stroke-dasharray=""/>
+<text x="740.67" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">0</text>
+<line x1="859.33" y1="233.00" x2="859.33" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="859.33" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">3</text>
+<line x1="978.00" y1="233.00" x2="978.00" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="978.00" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">6</text>
+<text x="64.00" y="286.38" font-size="23" font-weight="600" fill="#22333d" text-anchor="start" class="">seed 101</text>
+<line x1="706.58" y1="278.38" x2="902.73" y2="278.38" stroke="#aabcc5" stroke-width="5" stroke-dasharray=""/>
+<rect x="696.58" y="268.38" width="20.00" height="20.00" fill="#59718d"><title>-0.862 pp</title></rect>
+<circle cx="902.73" cy="278.38" r="11" fill="#137e87"/>
+<text x="1134.00" y="287.38" font-size="27" font-weight="700" fill="#137e87" text-anchor="end" class="">+4.96</text>
+<text x="64.00" y="377.12" font-size="23" font-weight="600" fill="#22333d" text-anchor="start" class="">seed 102</text>
+<line x1="641.50" y1="369.12" x2="902.73" y2="369.12" stroke="#aabcc5" stroke-width="5" stroke-dasharray=""/>
+<rect x="631.50" y="359.12" width="20.00" height="20.00" fill="#59718d"><title>-2.507 pp</title></rect>
+<circle cx="902.73" cy="369.12" r="11" fill="#137e87"/>
+<text x="1134.00" y="378.12" font-size="27" font-weight="700" fill="#137e87" text-anchor="end" class="">+6.60</text>
+<text x="64.00" y="467.88" font-size="23" font-weight="600" fill="#22333d" text-anchor="start" class="">seed 103</text>
+<line x1="503.04" y1="447.88" x2="497.49" y2="471.88" stroke="#aabcc5" stroke-width="5" stroke-dasharray=""/>
+<rect x="493.04" y="437.88" width="20.00" height="20.00" fill="#59718d"><title>-6.008 pp</title></rect>
+<circle cx="497.49" cy="471.88" r="11" fill="#137e87"/>
+<text x="1134.00" y="468.88" font-size="27" font-weight="700" fill="#a56b25" text-anchor="end" class="">−0.14</text>
+<text x="64.00" y="558.62" font-size="23" font-weight="600" fill="#22333d" text-anchor="start" class="">seed 104</text>
+<line x1="318.36" y1="550.62" x2="438.18" y2="550.62" stroke="#aabcc5" stroke-width="5" stroke-dasharray=""/>
+<rect x="308.36" y="540.62" width="20.00" height="20.00" fill="#59718d"><title>-10.676 pp</title></rect>
+<circle cx="438.18" cy="550.62" r="11" fill="#137e87"/>
+<text x="1134.00" y="559.62" font-size="27" font-weight="700" fill="#137e87" text-anchor="end" class="">+3.03</text>
+<line x1="64.00" y1="675.00" x2="1136.00" y2="675.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="64.00" y="719.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="start" class="">四对平均改善 +3.61 pp。101 和 102 提交了同一个改式，不能算两次独立发现。</text>
+<text x="64.00" y="765.00" font-size="16" font-weight="400" fill="#60717b" text-anchor="start" class="">来源：reproduce/feedback_rl/results/eval/trajectories.jsonl</text>
+</svg>

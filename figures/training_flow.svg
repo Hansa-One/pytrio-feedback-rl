@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="chart-title chart-desc" xml:lang="zh-CN">
+<title id="chart-title">可见期负责反馈，裁判期负责奖励</title>
+<desc id="chart-desc">同一道题从初始策略独立采四条轨迹。先看其中一条如何交卷，再看四条如何一起更新。</desc>
+<metadata>[{&quot;path&quot;: &quot;../feedback_rl/results/train/group.json&quot;, &quot;sha256&quot;: &quot;8afd6ef40f11cb3d3d22ad7adf34935b6eab9cc64f5ef5057ced128568c42ece&quot;}]</metadata>
+<style>text{font-family:sans-serif;font-variant-numeric:tabular-nums}.tick{fill:#60717b;font-size:17px}.note{fill:#60717b;font-size:17px}</style>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" fill="#fffefa"><title></title></rect>
+<line x1="64.00" y1="40.00" x2="108.00" y2="40.00" stroke="#137e87" stroke-width="4" stroke-dasharray=""/>
+<text x="64.00" y="88.00" font-size="34" font-weight="700" fill="#22333d" text-anchor="start" class="">可见期负责反馈，裁判期负责奖励</text>
+<text x="1136.00" y="49.00" font-size="20" font-weight="700" fill="#137e87" text-anchor="end" class="">02   /   TRAIN</text>
+<text x="64.00" y="132.00" font-size="23" font-weight="400" fill="#60717b" text-anchor="start" class="">同一道题从初始策略独立采四条轨迹。先看其中一条如何交卷，再看四条如何一起更新。</text>
+<rect x="64.00" y="227.00" width="298.00" height="108.00" fill="#e5f3f1"><title></title></rect>
+<rect x="64.00" y="227.00" width="5.00" height="108.00" fill="#137e87"><title></title></rect>
+<text x="213.00" y="270.00" font-size="25" font-weight="700" fill="#137e87" text-anchor="middle" class="">初始 27B 策略</text>
+<text x="213.00" y="308.00" font-size="20" font-weight="400" fill="#22333d" text-anchor="middle" class="">输出一条 JSON 动作</text>
+<rect x="451.00" y="227.00" width="298.00" height="108.00" fill="#edf1f6"><title></title></rect>
+<rect x="451.00" y="227.00" width="5.00" height="108.00" fill="#59718d"><title></title></rect>
+<text x="600.00" y="270.00" font-size="25" font-weight="700" fill="#59718d" text-anchor="middle" class="">本地回测工具</text>
+<text x="600.00" y="308.00" font-size="20" font-weight="400" fill="#22333d" text-anchor="middle" class="">只看 2022 年 9 月</text>
+<line x1="362.00" y1="281.00" x2="446.00" y2="281.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="446.00" y1="281.00" x2="434.00" y2="288.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="446.00" y1="281.00" x2="434.00" y2="274.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<text x="405.00" y="259.00" font-size="18" font-weight="600" fill="#137e87" text-anchor="middle" class="">评估</text>
+<line x1="600.00" y1="227.00" x2="600.00" y2="181.00" stroke="#59718d" stroke-width="3" stroke-dasharray=""/>
+<line x1="600.00" y1="181.00" x2="213.00" y2="181.00" stroke="#59718d" stroke-width="3" stroke-dasharray=""/>
+<line x1="213.00" y1="181.00" x2="213.00" y2="222.00" stroke="#59718d" stroke-width="3" stroke-dasharray=""/>
+<line x1="213.00" y1="222.00" x2="206.00" y2="210.00" stroke="#59718d" stroke-width="3" stroke-dasharray=""/>
+<line x1="213.00" y1="222.00" x2="220.00" y2="210.00" stroke="#59718d" stroke-width="3" stroke-dasharray=""/>
+<text x="406.00" y="211.00" font-size="19" font-weight="600" fill="#59718d" text-anchor="middle" class="">候选 ID + 可见反馈</text>
+<text x="503.00" y="378.00" font-size="21" font-weight="600" fill="#60717b" text-anchor="middle" class="">至多三次尝试，允许提前提交</text>
+<rect x="838.00" y="227.00" width="298.00" height="108.00" fill="#fff0db"><title></title></rect>
+<rect x="838.00" y="227.00" width="5.00" height="108.00" fill="#a56b25"><title></title></rect>
+<text x="987.00" y="270.00" font-size="25" font-weight="700" fill="#a56b25" text-anchor="middle" class="">独立裁判</text>
+<text x="987.00" y="308.00" font-size="20" font-weight="400" fill="#22333d" text-anchor="middle" class="">只评已提交的 ID</text>
+<line x1="213.00" y1="335.00" x2="213.00" y2="422.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="213.00" y1="422.00" x2="987.00" y2="422.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="987.00" y1="422.00" x2="987.00" y2="340.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="987.00" y1="340.00" x2="994.00" y2="352.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="987.00" y1="340.00" x2="980.00" y2="352.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<text x="600.00" y="454.00" font-size="20" font-weight="600" fill="#a56b25" text-anchor="middle" class="">提交后锁定公式，才打开 10–11 月</text>
+<rect x="838.00" y="514.00" width="298.00" height="108.00" fill="#fff0db"><title></title></rect>
+<rect x="838.00" y="514.00" width="5.00" height="108.00" fill="#a56b25"><title></title></rect>
+<text x="987.00" y="557.00" font-size="25" font-weight="700" fill="#a56b25" text-anchor="middle" class="">汇集四个奖励</text>
+<text x="987.00" y="595.00" font-size="20" font-weight="400" fill="#22333d" text-anchor="middle" class="">每条轨迹一个分数</text>
+<line x1="1136.00" y1="281.00" x2="1160.00" y2="281.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="1160.00" y1="281.00" x2="1160.00" y2="568.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="1160.00" y1="568.00" x2="1141.00" y2="568.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="1141.00" y1="568.00" x2="1153.00" y2="561.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<line x1="1141.00" y1="568.00" x2="1153.00" y2="575.00" stroke="#a56b25" stroke-width="3" stroke-dasharray=""/>
+<rect x="451.00" y="514.00" width="298.00" height="108.00" fill="#e5f3f1"><title></title></rect>
+<rect x="451.00" y="514.00" width="5.00" height="108.00" fill="#137e87"><title></title></rect>
+<text x="600.00" y="557.00" font-size="25" font-weight="700" fill="#137e87" text-anchor="middle" class="">组内优势</text>
+<text x="600.00" y="595.00" font-size="20" font-weight="400" fill="#22333d" text-anchor="middle" class="">奖励 − 同组均值</text>
+<rect x="64.00" y="514.00" width="298.00" height="108.00" fill="#e5f3f1"><title></title></rect>
+<rect x="64.00" y="514.00" width="5.00" height="108.00" fill="#137e87"><title></title></rect>
+<text x="213.00" y="557.00" font-size="25" font-weight="700" fill="#137e87" text-anchor="middle" class="">PyTRIO 更新一次</text>
+<text x="213.00" y="595.00" font-size="20" font-weight="400" fill="#22333d" text-anchor="middle" class="">只训练模型生成的动作</text>
+<line x1="838.00" y1="568.00" x2="754.00" y2="568.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="754.00" y1="568.00" x2="766.00" y2="561.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="754.00" y1="568.00" x2="766.00" y2="575.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="451.00" y1="568.00" x2="367.00" y2="568.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="367.00" y1="568.00" x2="379.00" y2="561.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="367.00" y1="568.00" x2="379.00" y2="575.00" stroke="#137e87" stroke-width="3" stroke-dasharray=""/>
+<line x1="64.00" y1="675.00" x2="1136.00" y2="675.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="64.00" y="719.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="start" class="">裁判分数不回传给提案中的模型。若四条奖励完全相同，则优势为零，本批跳过更新。</text>
+<text x="64.00" y="765.00" font-size="16" font-weight="400" fill="#60717b" text-anchor="start" class="">来源：reproduce/feedback_rl/results/train/group.json</text>
+</svg>

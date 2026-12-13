@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="chart-title chart-desc" xml:lang="zh-CN">
+<title id="chart-title">换三个时段，提升方向并不一致</title>
+<desc id="chart-desc">持出净超额（百分点）。每个点先对同一时段的四个种子取平均，零线代表同池等权。</desc>
+<metadata>[{&quot;path&quot;: &quot;../feedback_rl/results/cross-window/report.json&quot;, &quot;sha256&quot;: &quot;b23f62e9e4f0e4dc8b85ec72f5b485038f79b7aa9d72f20edffaa3e9615c3862&quot;}]</metadata>
+<style>text{font-family:sans-serif;font-variant-numeric:tabular-nums}.tick{fill:#60717b;font-size:17px}.note{fill:#60717b;font-size:17px}</style>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" fill="#fffefa"><title></title></rect>
+<line x1="64.00" y1="40.00" x2="108.00" y2="40.00" stroke="#137e87" stroke-width="4" stroke-dasharray=""/>
+<text x="64.00" y="88.00" font-size="34" font-weight="700" fill="#22333d" text-anchor="start" class="">换三个时段，提升方向并不一致</text>
+<text x="1136.00" y="49.00" font-size="20" font-weight="700" fill="#137e87" text-anchor="end" class="">02   /   RL</text>
+<text x="64.00" y="132.00" font-size="23" font-weight="400" fill="#60717b" text-anchor="start" class="">持出净超额（百分点）。每个点先对同一时段的四个种子取平均，零线代表同池等权。</text>
+<rect x="66.00" y="174.00" width="18.00" height="18.00" fill="#59718d"><title></title></rect>
+<text x="98.00" y="191.00" font-size="22" font-weight="400" fill="#59718d" text-anchor="start" class="">更新前 · SFT</text>
+<circle cx="323.00" cy="183.00" r="10" fill="#137e87"/>
+<text x="346.00" y="191.00" font-size="22" font-weight="400" fill="#137e87" text-anchor="start" class="">更新后 · 一步 RL</text>
+<text x="1134.00" y="191.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="end" class="">配对差 / pp</text>
+<line x1="266.00" y1="233.00" x2="266.00" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="266.00" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">-15</text>
+<line x1="408.40" y1="233.00" x2="408.40" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="408.40" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">-10</text>
+<line x1="550.80" y1="233.00" x2="550.80" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="550.80" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">-5</text>
+<line x1="693.20" y1="233.00" x2="693.20" y2="596.00" stroke="#60717b" stroke-width="2" stroke-dasharray=""/>
+<text x="693.20" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">0</text>
+<line x1="835.60" y1="233.00" x2="835.60" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="835.60" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">5</text>
+<line x1="978.00" y1="233.00" x2="978.00" y2="596.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="978.00" y="636.00" font-size="21" font-weight="400" fill="#60717b" text-anchor="middle" class="">10</text>
+<text x="64.00" y="301.50" font-size="23" font-weight="600" fill="#22333d" text-anchor="start" class="">2022.03–04</text>
+<line x1="344.20" y1="293.50" x2="774.95" y2="293.50" stroke="#aabcc5" stroke-width="5" stroke-dasharray=""/>
+<rect x="334.20" y="283.50" width="20.00" height="20.00" fill="#59718d"><title>-12.254 pp</title></rect>
+<circle cx="774.95" cy="293.50" r="11" fill="#137e87"/>
+<text x="1134.00" y="302.50" font-size="27" font-weight="700" fill="#137e87" text-anchor="end" class="">+15.12</text>
+<text x="64.00" y="422.50" font-size="23" font-weight="600" fill="#22333d" text-anchor="start" class="">2023.07–08</text>
+<line x1="673.86" y1="414.50" x2="461.20" y2="414.50" stroke="#aabcc5" stroke-width="5" stroke-dasharray=""/>
+<rect x="663.86" y="404.50" width="20.00" height="20.00" fill="#59718d"><title>-0.679 pp</title></rect>
+<circle cx="461.20" cy="414.50" r="11" fill="#137e87"/>
+<text x="1134.00" y="423.50" font-size="27" font-weight="700" fill="#a56b25" text-anchor="end" class="">−7.47</text>
+<text x="64.00" y="543.50" font-size="23" font-weight="600" fill="#22333d" text-anchor="start" class="">2024.12–25.01</text>
+<line x1="279.16" y1="535.50" x2="867.43" y2="535.50" stroke="#aabcc5" stroke-width="5" stroke-dasharray=""/>
+<rect x="269.16" y="525.50" width="20.00" height="20.00" fill="#59718d"><title>-14.538 pp</title></rect>
+<circle cx="867.43" cy="535.50" r="11" fill="#137e87"/>
+<text x="1134.00" y="544.50" font-size="27" font-weight="700" fill="#137e87" text-anchor="end" class="">+20.66</text>
+<line x1="64.00" y1="675.00" x2="1136.00" y2="675.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="64.00" y="719.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="start" class="">夏季四个种子的表现都回落了。这里有三个市场窗口，不是十二个独立样本。</text>
+<text x="64.00" y="765.00" font-size="16" font-weight="400" fill="#60717b" text-anchor="start" class="">来源：reproduce/feedback_rl/results/cross-window/report.json</text>
+</svg>

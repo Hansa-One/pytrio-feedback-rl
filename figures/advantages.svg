@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="chart-title chart-desc" xml:lang="zh-CN">
+<title id="chart-title">都跑输基准，为什么还有三个正优势？</title>
+<desc id="chart-desc">左边与同池基准比较；右边把每条奖励减去同组均值。两边都用小数，长度比例相同。</desc>
+<metadata>[{&quot;path&quot;: &quot;../feedback_rl/results/train/group.json&quot;, &quot;sha256&quot;: &quot;8afd6ef40f11cb3d3d22ad7adf34935b6eab9cc64f5ef5057ced128568c42ece&quot;}]</metadata>
+<style>text{font-family:sans-serif;font-variant-numeric:tabular-nums}.tick{fill:#60717b;font-size:17px}.note{fill:#60717b;font-size:17px}</style>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" fill="#fffefa"><title></title></rect>
+<line x1="64.00" y1="40.00" x2="108.00" y2="40.00" stroke="#137e87" stroke-width="4" stroke-dasharray=""/>
+<text x="64.00" y="88.00" font-size="34" font-weight="700" fill="#22333d" text-anchor="start" class="">都跑输基准，为什么还有三个正优势？</text>
+<text x="1136.00" y="49.00" font-size="20" font-weight="700" fill="#137e87" text-anchor="end" class="">02   /   RL</text>
+<text x="64.00" y="132.00" font-size="23" font-weight="400" fill="#60717b" text-anchor="start" class="">左边与同池基准比较；右边把每条奖励减去同组均值。两边都用小数，长度比例相同。</text>
+<text x="355.00" y="202.00" font-size="24" font-weight="600" fill="#22333d" text-anchor="middle" class="">裁判奖励</text>
+<text x="884.00" y="202.00" font-size="24" font-weight="600" fill="#22333d" text-anchor="middle" class="">组内优势</text>
+<line x1="521.00" y1="239.00" x2="521.00" y2="595.00" stroke="#22333d" stroke-width="2" stroke-dasharray=""/>
+<text x="521.00" y="634.00" font-size="21" font-weight="600" fill="#60717b" text-anchor="middle" class="">0</text>
+<line x1="913.00" y1="239.00" x2="913.00" y2="595.00" stroke="#22333d" stroke-width="2" stroke-dasharray=""/>
+<text x="913.00" y="634.00" font-size="21" font-weight="600" fill="#60717b" text-anchor="middle" class="">0</text>
+<text x="64.00" y="289.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="start" class="">seed 17</text>
+<rect x="355.50" y="269.00" width="165.50" height="26.00" fill="#59718d"><title></title></rect>
+<text x="533.00" y="289.00" font-size="19" font-weight="600" fill="#59718d" text-anchor="start" class="">−0.03678</text>
+<rect x="913.00" y="269.00" width="6.99" height="26.00" fill="#137e87"><title></title></rect>
+<text x="931.99" y="289.00" font-size="19" font-weight="600" fill="#137e87" text-anchor="start" class="">+0.00155</text>
+<text x="64.00" y="379.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="start" class="">seed 18</text>
+<rect x="218.44" y="359.00" width="302.56" height="26.00" fill="#59718d"><title></title></rect>
+<text x="533.00" y="379.00" font-size="19" font-weight="600" fill="#59718d" text-anchor="start" class="">−0.06724</text>
+<rect x="782.93" y="359.00" width="130.07" height="26.00" fill="#a56b25"><title></title></rect>
+<text x="925.00" y="379.00" font-size="19" font-weight="600" fill="#a56b25" text-anchor="start" class="">−0.02890</text>
+<text x="64.00" y="469.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="start" class="">seed 19</text>
+<rect x="464.60" y="449.00" width="56.40" height="26.00" fill="#59718d"><title></title></rect>
+<text x="533.00" y="469.00" font-size="19" font-weight="600" fill="#59718d" text-anchor="start" class="">−0.01253</text>
+<rect x="913.00" y="449.00" width="116.09" height="26.00" fill="#137e87"><title></title></rect>
+<text x="1041.09" y="469.00" font-size="19" font-weight="600" fill="#137e87" text-anchor="start" class="">+0.02580</text>
+<text x="64.00" y="559.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="start" class="">seed 20</text>
+<rect x="355.50" y="539.00" width="165.50" height="26.00" fill="#59718d"><title></title></rect>
+<text x="533.00" y="559.00" font-size="19" font-weight="600" fill="#59718d" text-anchor="start" class="">−0.03678</text>
+<rect x="913.00" y="539.00" width="6.99" height="26.00" fill="#137e87"><title></title></rect>
+<text x="931.99" y="559.00" font-size="19" font-weight="600" fill="#137e87" text-anchor="start" class="">+0.00155</text>
+<line x1="348.51" y1="236.00" x2="348.51" y2="589.00" stroke="#a56b25" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="348.51" y="634.00" font-size="20" font-weight="600" fill="#a56b25" text-anchor="middle" class="">均值 −0.03833</text>
+<line x1="64.00" y1="675.00" x2="1136.00" y2="675.00" stroke="#dfe5e7" stroke-width="1" stroke-dasharray=""/>
+<text x="64.00" y="719.00" font-size="22" font-weight="600" fill="#22333d" text-anchor="start" class="">seed 19 跑输基准最少，组内优势最大。正优势只说明比同组平均好，不代表策略盈利。</text>
+<text x="64.00" y="765.00" font-size="16" font-weight="400" fill="#60717b" text-anchor="start" class="">来源：reproduce/feedback_rl/results/train/group.json</text>
+</svg>
