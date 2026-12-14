@@ -159,7 +159,7 @@ python -m pytest -q tests
 
 **第一篇训好的模型别丢。** 接着那份权重走，第二篇主线只多约 **0.07 元**。四条轨迹里，模型一轮轮看提示和工具反馈，采样输入共 6,154 个 token，生成 274 个。交给训练器时，每条轨迹拼成一条序列，合计 2,441 个训练位置。这里既算了采样，也算了训练。
 
-连同第一篇和第三篇，按 [PyTRIO 标价](https://pytrio.com/home/pricing)估算，**三篇主线约 1.43 元**。本篇第 5 节用自己的权重跑四种子配对评测，另加约 0.05 元；再加第一篇双模型盲测，三篇合计约 **1.86 元**。这是按归档用量估算，不含下面的独立试跑和扩展实验。[逐项核算](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md#三篇一起跑怎么算钱)
+按 [PyTRIO 公开标价](https://pytrio.com/home/pricing)和归档用量估算，第一篇约 1.22 元，第二篇约 0.07 元，第三篇新版约 0.53 元，**三篇主线约 1.82 元**。再加第一篇双模型盲测、第二篇四种子配对评测及第三篇扩展评测，合计约 **2.30 元**。非实扣账单，不包括旧版训练和额外试跑。[看费用明细](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md#三篇一起跑怎么算钱)
 
 推理需要 `PYTRIO_API_KEY`；训练还需要 `SWANLAB_API_KEY` 和 `SWANLAB_PROJ_NAME`。用密钥管理工具把凭证注入当前进程，别把值写进命令历史、配置文件或实验目录。每次运行都指定一个尚不存在的 `--output` 目录。
 
@@ -258,6 +258,6 @@ python evaluate.py --run work/my-train --seeds 101 --execute --output work/my-pa
 
 可要是它两个月里只赢了两周，恰好有一周赢得特别多呢？这时 `max()` 依然会毫不犹豫地换。我们想看看，27B 会不会犹豫。
 
-[第三篇](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/PART_3_REVISION_TRAIN.md)从这里的放量因子重新出发。模型每窗可以改两次，再看两份分周结果，决定接受、保留或暂不判断。我们也把同一对候选交给更新前的权重，检查它会不会选得不一样。
+[第三篇](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/PART_3_REVISION_TRAIN.md)从这里的放量因子重新出发。用 48 对示范训练评审，先检验它能否执行同一套取舍标准，再让本篇模型重新提案，比较两版评审的选择。
 
 [读总集篇：三次训练怎样接起来](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md) · [下载完整复现包](https://github.com/Hansa-One/pytrio-factor-agent/releases/latest)
