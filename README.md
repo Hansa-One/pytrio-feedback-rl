@@ -1,14 +1,8 @@
-# 第二篇｜给 27B 三次回测机会，它会怎么改一条跑输的因子？
+# 第二篇｜给 27B 三次回测机会，让它自己优化选股因子
 
-[总集篇：从写公式到自主优化因子](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md) · [第一篇：写对公式](https://github.com/Hansa-One/pytrio-alpha101-sft#readme) · **第二篇：根据回测修改** · [第三篇：判断是否换式](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/PART_3_REVISION_TRAIN.md)
+[总集篇：从写公式到自主优化因子](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md) · [第一篇：写对公式](https://github.com/Hansa-One/pytrio-alpha101-sft#readme) · **第二篇：根据回测修改** · [第三篇：教 AI 学你的取舍](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/PART_3_REVISION_TRAIN.md)
 
-做因子研究，有一种活儿特别适合交给 AI。
-
-你想到「放量的股票会不会更强」，写好公式，跑了一遍。没跑赢。你把一天改成五天，又跑一遍。还是没跑赢。光标停在那个 `5` 上，你开始认真考虑要不要改成 `10`。
-
-要是把回测工具交给 27B，它能不能想出点换数字以外的办法？
-
-**我们给它三次机会。结果有一回，它用到第二次就交卷了。**
+自己写选股公式，最常卡在调参数上：放量看一天没跑赢，改成五天还是不行，盯着数字琢磨要不要再改十天。这篇我们把回测工具交给 27B，不按人预设的思路框住它，看它在三次机会里，能不能自主提出新改法，而不只是换天数。
 
 2023 年 9 月，模型自己提出按放量幅度选股。它交给回测工具的第一条消息是：
 
@@ -159,7 +153,7 @@ python -m pytest -q tests
 
 **第一篇训好的模型别丢。** 接着那份权重走，第二篇主线只多约 **0.07 元**。四条轨迹里，模型一轮轮看提示和工具反馈，采样输入共 6,154 个 token，生成 274 个。交给训练器时，每条轨迹拼成一条序列，合计 2,441 个训练位置。这里既算了采样，也算了训练。
 
-按 [PyTRIO 公开标价](https://pytrio.com/home/pricing)和归档用量估算，第一篇约 1.22 元，第二篇约 0.07 元，第三篇新版约 0.53 元，**三篇主线约 1.82 元**。再加第一篇双模型盲测、第二篇四种子配对评测及第三篇扩展评测，合计约 **2.30 元**。非实扣账单，不包括旧版训练和额外试跑。[看费用明细](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md#三篇一起跑怎么算钱)
+按 [PyTRIO 标价](https://pytrio.com/home/pricing)和本次用量估算，从第一篇到训练一份自己的偏好模型约 **1.63 元**。加上前两篇可选配对评测、再训练另一种风格，约 **2.38 元**。非实扣账单。[逐项核算](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md#三篇一起跑怎么算钱)
 
 推理需要 `PYTRIO_API_KEY`；训练还需要 `SWANLAB_API_KEY` 和 `SWANLAB_PROJ_NAME`。用密钥管理工具把凭证注入当前进程，别把值写进命令历史、配置文件或实验目录。每次运行都指定一个尚不存在的 `--output` 目录。
 
@@ -252,12 +246,8 @@ python evaluate.py --run work/my-train --seeds 101 --execute --output work/my-pa
 
 图表复算：下载[总集篇复现包](https://github.com/Hansa-One/pytrio-factor-agent/releases/latest)，在解压后的根目录运行 `python3 plot_series.py`。本篇的四张图由[标准库绘图脚本](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/plot_series.py)和归档数据生成，不需要训练账号。
 
-## 下一步：让模型决定要不要换掉原式
+## 下一步：改出了两份好方案，你留哪份？
 
-三次试完，或者三十次试完，屏幕上总会有一条分数最高的公式。你当然可以写一行 `max()` 把它挑出来。
-
-可要是它两个月里只赢了两周，恰好有一周赢得特别多呢？这时 `max()` 依然会毫不犹豫地换。我们想看看，27B 会不会犹豫。
-
-[第三篇](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/PART_3_REVISION_TRAIN.md)从这里的放量因子重新出发。用 48 对示范训练评审，先检验它能否执行同一套取舍标准，再让本篇模型重新提案，比较两版评审的选择。
+到这里，模型已经能拿着回测反馈自己改公式，但改出多个版本后怎么筛，还得看我自己的习惯。比如两版因子都跑赢了基准，一版少回撤、走得稳，另一版超额更高但波动大，到底留哪一个，并没有标准答案。[第三篇](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/PART_3_REVISION_TRAIN.md)就接着往下做：先在真实日线行情里模拟这两种偏好分别训练，看看模型能不能按标准做取舍；你也可以给 24 对方案打标签，按自己的风格训练专属的投资研究助手。
 
 [读总集篇：三次训练怎样接起来](https://github.com/Hansa-One/pytrio-factor-agent/blob/main/COMPLETE_TUTORIAL.md) · [下载完整复现包](https://github.com/Hansa-One/pytrio-factor-agent/releases/latest)
